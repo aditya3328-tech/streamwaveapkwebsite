@@ -24,7 +24,7 @@ export const APK_VERSIONS: ApkVersion[] = [
     version: "1.2.0",
     file: "StreamWave_1.2.0_Official.apk",
     latest: true,
-    date: "July 2026",
+    date: "August 2026",
     status: "Recommended",
     notes: [
       "Telegram community integration",
